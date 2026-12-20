@@ -1,12 +1,14 @@
 {
   "texts": {},
-  "defaults": {},
+  "defaults": {
+    "theme_mode": "black"
+  },
   "hidden": [],
   "news": {
-    "enabled": false,
-    "title": "",
-    "text": "",
-    "link_text": "",
+    "enabled": true,
+    "title": "Тест",
+    "text": "тихон",
+    "link_text": "111111111",
     "link_url": "",
     "style": "info"
   },
