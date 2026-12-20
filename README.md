@@ -15,6 +15,8 @@
   <a href="https://vdvfdr-lab.github.io/tikhon/">Сайт</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/vdvfdr-lab/tikhon/releases">Все версии</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/vdvfdr-lab/tikhon/issues/new?template=feedback.yml">Оставить отзыв</a>
 </p>
 
 <p align="center">
@@ -60,6 +62,9 @@
 
 **Нашёл ошибку?** Кнопка со спасательным кругом в лаунчере → «Сообщить о проблеме», или
 [создай issue](https://github.com/vdvfdr-lab/tikhon/issues).
+
+**Хочешь поделиться впечатлениями?** [Оставь отзыв](https://github.com/vdvfdr-lab/tikhon/issues/new?template=feedback.yml)
+или [почитай отзывы игроков](https://github.com/vdvfdr-lab/tikhon/issues?q=is%3Aissue+label%3Afeedback).
 
 ---
 

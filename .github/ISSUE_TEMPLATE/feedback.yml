@@ -1,0 +1,34 @@
+name: Оставить отзыв
+description: Поделись впечатлениями о Tikhon или предложи улучшение.
+title: "[Отзыв] "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Отзыв увидят все посетители репозитория. Не добавляй пароли, токены или личные данные.
+  - type: dropdown
+    id: rating
+    attributes:
+      label: Как тебе Tikhon?
+      options:
+        - 5 — Отлично
+        - 4 — Хорошо
+        - 3 — Нормально
+        - 2 — Есть проблемы
+        - 1 — Не понравилось
+    validations:
+      required: true
+  - type: textarea
+    id: experience
+    attributes:
+      label: Твой отзыв
+      description: Что понравилось? Что мешало или чего не хватило?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Версия Tikhon
+      description: Если знаешь, укажи версию лаунчера.
+      placeholder: "Например, 1.7.1"
