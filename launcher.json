@@ -1,0 +1,14 @@
+{
+  "texts": {},
+  "defaults": {},
+  "hidden": [],
+  "news": {
+    "enabled": false,
+    "title": "",
+    "text": "",
+    "link_text": "",
+    "link_url": "",
+    "style": "info"
+  },
+  "stats_url": ""
+}
