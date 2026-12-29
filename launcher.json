@@ -5,23 +5,25 @@
   },
   "hidden": [],
   "news": {
-    "enabled": true,
-    "title": "Тест",
-    "text": "тихон",
-    "link_text": "111111111",
+    "enabled": false,
+    "title": "",
+    "text": "",
+    "link_text": "",
     "link_url": "",
     "style": "info"
   },
   "stats_url": "",
   "feed": [
     {
-      "pinned": false,
-      "title": "test",
+      "pinned": true,
+      "title": "Вышел Tikhon 3.0.0",
       "category": "Обновления",
-      "date": "2026-12-22",
-      "summary": "22",
-      "body": "2222222",
-      "cover": ""
+      "date": "2026-12-29",
+      "summary": "Новое оформление, аккаунт Tikhon, редактор скинов, чаты и группы.",
+      "body": "Сборки, миры и друзья остаются на месте. После обновления лаунчер один раз попросит принять соглашение и политику конфиденциальности. Личный чат работает, когда у обоих друзей установлена версия 3.0.",
+      "cover": "",
+      "link_text": "Что нового",
+      "link_url": "https://vdvfdr-lab.github.io/tikhon/#new"
     }
   ]
 }
