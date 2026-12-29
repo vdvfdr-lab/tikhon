@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Политика конфиденциальности — Tikhon</title>
+<meta name="description" content="Какие данные использует лаунчер Tikhon, зачем они нужны, сколько хранятся и как их удалить.">
+<link rel="icon" href="favicon.ico">
+<style>
+  :root { --bg: #0f1013; --panel: #16181c; --border: #2b2f36; --text: #eceef1; --muted: #9aa0aa; --accent: #ff8f3f; }
+  @media (prefers-color-scheme: light) {
+    :root { --bg: #f5f6f8; --panel: #ffffff; --border: #dfe2e8; --text: #1b1e24; --muted: #5f6672; --accent: #b4500b; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 Inter, "Segoe UI", system-ui, sans-serif; }
+  a { color: var(--accent); }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+  header { border-bottom: 1px solid var(--border); }
+  header .wrap { display: flex; align-items: center; height: 64px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 20px; color: var(--text); text-decoration: none; }
+  .brand img { width: 32px; height: 32px; }
+  main { padding: 40px 0 56px; }
+  h1 { font-size: clamp(28px, 5vw, 38px); line-height: 1.15; margin: 0 0 8px; }
+  h2 { font-size: 21px; margin: 34px 0 8px; }
+  p { margin: 0 0 12px; }
+  ul { margin: 0 0 12px; padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  .date { color: var(--muted); }
+  .box { background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 18px 20px; margin: 22px 0; }
+  .box p:last-child { margin: 0; }
+  footer { border-top: 1px solid var(--border); padding: 24px 0 36px; color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="./"><img src="img/logo.svg" alt="">Tikhon</a></div></header>
+<main><div class="wrap">
+  <h1>Политика конфиденциальности</h1>
+  <p class="date">Действует с 29 декабря 2026 года</p>
+
+  <div class="box">
+    <p>Tikhon — бесплатный независимый лаунчер Minecraft. Данные нужны только для работы его функций. Мы не продаём их и не используем для рекламы.</p>
+  </div>
+
+  <h2>Вход через Google</h2>
+  <p>Вход через Google необязателен: вместо него можно зарегистрироваться по электронной почте. Если ты выбрал Google, мы запрашиваем только разрешения <code>openid</code> и <code>email</code> и получаем:</p>
+  <ul>
+    <li>адрес электронной почты и отметку Google о том, что он подтверждён;</li>
+    <li>постоянный номер аккаунта Google. Мы храним не сам номер, а его необратимый отпечаток.</li>
+  </ul>
+  <p>Эти данные нужны, чтобы создать аккаунт Tikhon и узнавать тебя при следующем входе. Пароль Google мы не видим. К письмам, контактам, файлам и другим данным Google доступа не запрашиваем. Данные, полученные от Google, никому не передаём, кроме Cloudflare, где работает служба Tikhon.</p>
+  <p>Отозвать доступ можно в <a href="https://myaccount.google.com/connections">настройках аккаунта Google</a>. Аккаунт Tikhon при этом останется, как его удалить — написано ниже.</p>
+
+  <h2>Аккаунт Tikhon</h2>
+  <p>Служба Tikhon хранит адрес почты, никнейм, аватар, если он загружен, и список устройств, на которых выполнен вход. Пароль не хранится: служба получает только результат его необратимого преобразования.</p>
+  <p>Коды для входа приходят письмом через Gmail. Код действует 10 минут. Сеанс завершается после 30 дней без использования и не позже чем через 180 дней.</p>
+
+  <h2>Друзья и сообщения</h2>
+  <p>Служба хранит код друга, ник, открытые ключи шифрования, списки друзей и группы. Ей видно, кто с кем и когда общается, кто в сети и доставлено ли сообщение.</p>
+  <p>Новые личные сообщения шифруются на устройствах, прочитать их служба не может. Сообщения из прежних версий лаунчера могли храниться без шифрования. Сообщения удаляются со службы примерно через 30 дней. У собеседника могут остаться его копии.</p>
+  <p>Если файл не удалось передать другу напрямую, он отправляется в зашифрованном виде через tmp0.cc и хранится там до 7 дней. При прямой передаче собеседник может увидеть твой IP-адрес.</p>
+
+  <h2>Обращения в поддержку</h2>
+  <p>Текст обращения и журналы отправляются, только если ты сам подтвердил отправку. Их получает сотрудник поддержки в Telegram. Статус и ответ удаляются со службы примерно через 30 дней, копия в Telegram может храниться дольше.</p>
+
+  <h2>Что остаётся на компьютере</h2>
+  <p>Настройки, миры, сборки и журналы хранятся в папке лаунчера. Ключи входа защищены средствами Windows. Удаление программы не стирает игровые данные.</p>
+
+  <h2>Другие сервисы</h2>
+  <p>Лаунчер обращается к сервисам, которые нужны для выбранных действий: Cloudflare, GitHub, Minecraft и Microsoft, Ely.by, Modrinth, CurseForge и серверам загрузчиков модов. Как и любой сайт, они видят IP-адрес и время запроса. У каждого из них своя политика конфиденциальности. Служба Tikhon использует IP-адрес, чтобы ограничивать слишком частые запросы.</p>
+
+  <h2>Как удалить данные</h2>
+  <ul>
+    <li>В лаунчере открой «Аккаунты» → «Профиль и сеансы» → «Отключить аккаунт». Почта, пароль, аватар, связь с Google и все сеансы удалятся сразу.</li>
+    <li>Если ты входишь через Google и пароля нет, сначала задай его: «Войти» → «Забыли пароль?».</li>
+    <li>После этого останется профиль друзей с кодом и ником. Чтобы удалить и его, напиши в поддержку.</li>
+  </ul>
+
+  <h2>Связаться с нами</h2>
+  <p>Вопросы и просьбы об удалении данных принимаем через «Службу поддержки» в лаунчере и на <a href="https://github.com/vdvfdr-lab/tikhon/issues">странице проекта в GitHub</a>. Обращения в GitHub видны всем, поэтому не указывай там почту, пароли и коды.</p>
+
+  <h2>Изменения</h2>
+  <p>Если правила изменятся, мы обновим эту страницу и дату вверху.</p>
+
+  <div class="box" lang="en">
+    <p><strong>Google user data, in short.</strong> Tikhon requests only the <code>openid</code> and <code>email</code> scopes. It uses your email address and Google account identifier (stored as a one-way hash) solely to create your Tikhon account and sign you in. This data is not sold, not used for advertising, and not shared with anyone except Cloudflare, which hosts our service. You can delete it in the launcher: Accounts → Profile and sessions → Disconnect account.</p>
+  </div>
+</div></main>
+<footer><div class="wrap">© Tikhon · <a href="./">Главная</a> · Не является официальным продуктом Minecraft. Не одобрено и не связано с Mojang или Microsoft.</div></footer>
+</body>
+</html>
